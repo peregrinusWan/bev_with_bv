@@ -1,0 +1,18 @@
+[10592:33300:1208/102846.163:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[10592:33300:1208/102846.165:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[10592:33300:1208/102846.165:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[10592:15952:1208/102846.165:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.v3.filemap.sogouime
+[10592:15952:1208/102846.165:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[10592:15952:1208/102846.165:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:3
+[30420:33700:1208/102856.111:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[30420:30392:1208/102856.112:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.v3.filemap.sogouime
+[30420:30392:1208/102856.112:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[30420:30392:1208/102856.112:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:3
+[30420:33700:1208/102856.113:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[30420:33700:1208/102856.113:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[11220:31736:1208/102902.939:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[11220:31136:1208/102902.940:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.v3.filemap.sogouime
+[11220:31136:1208/102902.940:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[11220:31136:1208/102902.940:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:3
+[11220:31736:1208/102902.940:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[11220:31736:1208/102902.940:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed

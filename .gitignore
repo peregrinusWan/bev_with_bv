@@ -1,0 +1,13 @@
+/.idea/
+*/__pycache__
+*/.ipynb_checkpoints
+.venv/
+Tools/collect_data_old
+SurroundBirdEyeView/data
+*/data
+*/data_author
+*/raw
+*/work
+calib_report
+bev_runs
+1203
